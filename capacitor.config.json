@@ -1,0 +1,7 @@
+{
+  "appId": "com.aboyaqin.tv",
+  "appName": "AboYaqin TV",
+  "webDir": "www",
+  "server": { "cleartext": true },
+  "android": { "allowMixedContent": true }
+}
